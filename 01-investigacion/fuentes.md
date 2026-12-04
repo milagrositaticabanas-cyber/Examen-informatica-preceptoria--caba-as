@@ -41,13 +41,35 @@ El documento cubre solo el marco normativo. Todavía faltan la planilla, el info
 
 
 ## Búsqueda 2
-- **Pregunta que hice:**
+- **Pregunta que hice:**Rol: investigador preceptor
+Contexto: Caso: ausentismo en 2.º B – Escuela Secundaria "Tres Fronteras"
+(Escuela, curso y estudiantes ficticios.)
+Sos preceptor/a de 2.º año B del turno mañana de la Escuela Secundaria "Tres Fronteras". El curso tiene 28 estudiantes. En los primeros 20 días hábiles del bimestre, el equipo directivo detectó un aumento de las ausencias y de las llegadas tarde.
+La directora te pide un dossier de seguimiento con tres productos:
+Una planilla que ordene la asistencia del curso y clasifique a cada estudiante según el nivel de atención que necesita.
+Un informe de 1 a 2 páginas con la situación del curso y un plan de acción para el equipo de conducción.
+Una presentación de 6 láminas para la reunión con las familias del curso.
+Como preceptor/a, vos sos quien tiene el contacto más cotidiano con los estudiantes y las familias. Por eso el dossier tiene que ser claro, ordenado y respetuoso de la privacidad: en la reunión de familias no se muestran datos individuales.
+Pregunta del caso: ¿Qué estudiantes necesitan atención, qué acciones corresponden y cómo se lo comunicamos a las familias respetando la privacidad? 
+requerimiento: Generar una sintesis
+salida: .docx
+
 - **Dato obtenido:**
-- **Fuente (enlace):**
-- **Fecha de la fuente:**
+El documento tiene seis partes:
+
+Respuesta breve: explica por qué no se puede nombrar a nadie todavía.
+
+Niveles de atención: verde, amarillo, naranja y rojo, cada uno con su criterio sobre 20 días hábiles, su acción y su responsable. Por ejemplo, naranja son 4 a 5 ausencias o 3 faltas seguidas, y rojo son 6 o más ausencias o ningún contacto con la familia. Son umbrales propuestos por mí y hay que ajustarlos al límite de inasistencias de la escuela y al régimen provincial. Antes de clasificar, se pregunta el motivo de la ausencia.
+
+Plan de acción: cuatro etapas en tres semanas, desde cargar la planilla hasta el seguimiento semanal de los casos naranja y rojo. También incluye revisar causas comunes del curso, como el transporte o el horario de ingreso.
+
+Comunicación a las familias: en la reunión se muestran solo datos agregados del curso. Los casos individuales se tratan en entrevistas privadas. El mensaje es de acompañamiento y se apoya en el derecho a asistir con puntualidad (Ley 26.206, art. 126 inc. f) y en el uso reservado de los datos (Ley 25.326).
+
+Las 6 láminas: bienvenida, asistencia del curso, por qué importa asistir, cómo acompaña la escuela, qué se pide a las familias y canales de contacto.
+
+Limitaciones: los umbrales son ilustrativos y no hay datos reales.
 
 ## Búsqueda 3
 - **Pregunta que hice:**
 - **Dato obtenido:**
-- **Fuente (enlace):**
-- **Fecha de la fuente:**
+
