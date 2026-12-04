@@ -1,6 +1,7 @@
 # Presentación para la reunión de familias (Gamma)
 
 - **Enlace público de Gamma:**
+https://gamma.app/docs/8coattuitfnhn0h
 
 ## Estructura obligatoria (6 láminas)
 1. Portada (curso, escuela, fecha de reunión)
