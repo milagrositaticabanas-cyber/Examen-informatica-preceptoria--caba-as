@@ -38,8 +38,7 @@ No accedí al texto oficial completo del Régimen Académico Marco. Lo citado so
 Un borrador del Régimen Académico computa media inasistencia si el retraso supera los 15 minutos. Otro texto técnico menciona un máximo de 30 inasistencias. Son borradores y pueden no estar vigentes, así que no los usaría como umbrales sin confirmarlos con el CGE o la dirección.
 
 El documento cubre solo el marco normativo. Todavía faltan la planilla, el informe de 1 a 2 páginas y las 6 láminas.
-- **Fuente (enlace):** 
-- **Fecha de la fuente:**
+
 
 ## Búsqueda 2
 - **Pregunta que hice:**
